@@ -1,0 +1,20 @@
+# Python / Backend
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+storage_data/
+
+# Node / Frontend
+node_modules/
+.next/
+out/
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+
+# Env & Secrets
+.env
+.env.local
+.env.*.local
+*.pem

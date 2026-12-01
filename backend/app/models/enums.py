@@ -1,0 +1,37 @@
+import enum
+
+
+class UserRole(str, enum.Enum):
+    STANDARD = "STANDARD"
+    ADMIN = "ADMIN"
+    SHARED = "SHARED"
+
+
+class SharePermission(str, enum.Enum):
+    OWNER = "OWNER"
+    EDITOR = "EDITOR"
+    VIEWER = "VIEWER"
+    COMMENTER = "COMMENTER"
+
+
+class UploadStatus(str, enum.Enum):
+    PENDING = "PENDING"
+    UPLOADING = "UPLOADING"
+    COMPLETED = "COMPLETED"
+    ABORTED = "ABORTED"
+    EXPIRED = "EXPIRED"
+
+
+class ActivityAction(str, enum.Enum):
+    UPLOADED = "UPLOADED"
+    DOWNLOADED = "DOWNLOADED"
+    RENAMED = "RENAMED"
+    MOVED = "MOVED"
+    COPIED = "COPIED"
+    DELETED = "DELETED"
+    RESTORED = "RESTORED"
+    SHARED = "SHARED"
+    PERMISSION_CHANGED = "PERMISSION_CHANGED"
+    VERSION_UPLOADED = "VERSION_UPLOADED"
+    VERSION_RESTORED = "VERSION_RESTORED"
+    FOLDER_CREATED = "FOLDER_CREATED"
